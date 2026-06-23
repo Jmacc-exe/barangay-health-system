@@ -1,0 +1,19 @@
+{
+  "ftp://if0_42251249@ftpupload.net": {
+    "htdocs": {
+      "files for your website should be uploaded here!": {
+        "type": "-",
+        "size": 0,
+        "lmtime": 0,
+        "modified": false
+      },
+      "index2.html": {
+        "type": "-",
+        "size": 10160,
+        "lmtime": 0,
+        "modified": false
+      }
+    }
+  },
+  "$version": 1
+}
